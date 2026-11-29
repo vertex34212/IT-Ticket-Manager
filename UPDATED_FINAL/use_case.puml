@@ -1,0 +1,26 @@
+@startuml
+left to right direction
+actor Пользователь as U
+actor "IT-техник" as T
+rectangle "IT Ticket Manager" {
+usecase "Авторизоваться" as Login
+usecase "Создать заявку" as Create
+usecase "Просмотреть свои заявки" as View
+usecase "Подтвердить решение" as Confirm
+usecase "Отклонить решение" as Reject
+usecase "Просмотреть очередь" as Queue
+usecase "Принять в работу" as Take
+usecase "Указать решение" as Solve
+usecase "Закрыть заявку" as Close
+}
+U -- Login
+T -- Login
+U -- Create
+U -- View
+U -- Confirm
+U -- Reject
+T -- Queue
+T -- Take
+T -- Solve
+T -- Close
+@enduml
