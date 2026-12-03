@@ -1,7 +1,5 @@
-# IT Ticket Manager — вариант 10
+# IT Ticket Manager · Вариант 10
 
-Учебный проект настольной системы учёта IT-заявок. Все актуальные материалы для сдачи находятся в папке [UPDATED_FINAL](UPDATED_FINAL/): итоговый отчёт в DOCX и PDF, UML-диаграммы и их исходники, а также документация Git.
+[Итоговый отчёт PDF](UPDATED_FINAL/IT_Ticket_Manager_Report.pdf) · [Редактируемый DOCX](UPDATED_FINAL/IT_Ticket_Manager_Report.docx)
 
-[Прототип в Figma](https://www.figma.com/design/2uKVzo9PKUNHL4QuH4SUPk)
-
-Приложение и отправка email описаны как будущая реализация.
+[Все материалы, UML, экраны и команды Git](UPDATED_FINAL/README.md) · [Прототип Figma](https://www.figma.com/design/2uKVzo9PKUNHL4QuH4SUPk)

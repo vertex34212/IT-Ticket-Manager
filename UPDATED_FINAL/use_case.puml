@@ -1,4 +1,5 @@
 @startuml
+!pragma layout smetana
 left to right direction
 actor Пользователь as U
 actor "IT-техник" as T

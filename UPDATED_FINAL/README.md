@@ -1,20 +1,40 @@
-# IT Ticket Manager — вариант 10
+# IT Ticket Manager · Вариант 10
 
-Учебный проект настольной системы для регистрации и обработки IT-заявок. Пользователь создаёт заявку и проверяет решение, техник обрабатывает обращение и закрывает его после подтверждения.
+Индивидуальная работа по планированию настольной системы обработки IT-заявок.
 
-## Материалы проекта
+[Отчёт PDF](IT_Ticket_Manager_Report.pdf) · [Отчёт DOCX](IT_Ticket_Manager_Report.docx) · [Figma](https://www.figma.com/design/2uKVzo9PKUNHL4QuH4SUPk)
 
-- [Итоговый отчёт и спецификация требований (PDF)](IT_Ticket_Manager_Report.pdf)
-- [Итоговый отчёт и спецификация требований (DOCX)](IT_Ticket_Manager_Report.docx)
-- [Диаграмма вариантов использования](use_case_diagram.png) и [её исходник PlantUML](use_case.puml)
-- [Диаграмма активности](activity_diagram.png) и [её исходник PlantUML](activity_diagram.puml)
-- [Прототип интерфейса в Figma](https://www.figma.com/design/2uKVzo9PKUNHL4QuH4SUPk)
+## UML
 
-Отчёт содержит функциональные и нефункциональные требования, сценарии проверки, описание ролей, процесса обработки заявки и планируемой архитектуры. Приложение и отправка уведомлений по email рассматриваются как будущая реализация.
+- Use Case — [рисунок](use_case_diagram.png), [PlantUML](use_case.puml).
+- Activity — [рисунок](activity_diagram.png), [PlantUML](activity_diagram.puml).
 
-## Команды Git
+## Экраны прототипа
 
-Команды для работы с репозиторием и фиксации изменений:
+- [Авторизация](screens/01.png)
+- [Панель пользователя и mini-card](screens/02.png)
+- [Создание заявки](screens/03.png)
+- [Карточка заявки](screens/04.png)
+- [Панель техника](screens/05.png)
+- [Подтверждение и причина возврата](screens/06.png)
+- [Закрытие подтверждённой заявки](screens/07.png)
+
+## Git
+
+Первичная публикация в пустой удалённый репозиторий:
+
+```sh
+git init
+git branch -M main
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/vertex34212/IT-Ticket-Manager.git
+git push -u origin main
+```
+
+git init создаёт локальный репозиторий, git branch задаёт имя ветки, git add подготавливает файлы, git commit сохраняет версию, git remote add задаёт адрес GitHub, git push отправляет изменения. git clone загружает существующий проект, git status показывает состояние файлов.
+
+Работа с существующим репозиторием:
 
 ```sh
 git clone https://github.com/vertex34212/IT-Ticket-Manager.git
